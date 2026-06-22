@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+.python-version
+env/
+venv/
+ENV/
+.venv/
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
+docker-compose.override.yml
+**/docker-compose.override.yml
+
+# Build artifacts
+build/
+*.egg-info/
+dist/
+*.egg
+
+# Local environment
+.env
+.env.*
+
+# VS Code settings
+.vscode/*
+!.vscode/extensions.json
